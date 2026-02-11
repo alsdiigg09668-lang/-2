@@ -1,0 +1,121 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>القرآن الكريم | ياسر الدوسري</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Tahoma;
+    background:#0d1b2a;
+    color:white;
+    direction:rtl;
+}
+
+header{
+    background:#1b263b;
+    padding:20px;
+    text-align:center;
+    font-size:22px;
+}
+
+.container{
+    max-width:700px;
+    margin:30px auto;
+    padding:15px;
+}
+
+.surah-card{
+    background:#1b263b;
+    padding:15px;
+    margin:10px 0;
+    border-radius:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:0.3s;
+}
+
+.surah-card:hover{
+    background:#415a77;
+}
+
+.buttons button{
+    padding:6px 12px;
+    margin-left:5px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.play{
+    background:#00b4d8;
+    color:white;
+}
+
+.download{
+    background:#2ecc71;
+    color:white;
+}
+
+audio{
+    width:100%;
+    margin-top:20px;
+}
+</style>
+
+<script>
+function playSurah(file){
+    var player = document.getElementById("audioPlayer");
+    player.src = file;
+    player.play();
+}
+</script>
+
+</head>
+<body>
+
+<header>
+القرآن الكريم بصوت الشيخ ياسر الدوسري
+</header>
+
+<div class="container">
+
+<div class="surah-card">
+    <div>سورة الفاتحة</div>
+    <div class="buttons">
+        <button class="play" onclick="playSurah('https://download.quranicaudio.com/quran/yasser_ad-dussary/001.mp3')">▶ تشغيل</button>
+        <a href="https://download.quranicaudio.com/quran/yasser_ad-dussary/001.mp3" download>
+            <button class="download">⬇ تحميل</button>
+        </a>
+    </div>
+</div>
+
+<div class="surah-card">
+    <div>سورة الكهف</div>
+    <div class="buttons">
+        <button class="play" onclick="playSurah('https://download.quranicaudio.com/quran/yasser_ad-dussary/018.mp3')">▶ تشغيل</button>
+        <a href="https://download.quranicaudio.com/quran/yasser_ad-dussary/018.mp3" download>
+            <button class="download">⬇ تحميل</button>
+        </a>
+    </div>
+</div>
+
+<div class="surah-card">
+    <div>سورة يس</div>
+    <div class="buttons">
+        <button class="play" onclick="playSurah('https://download.quranicaudio.com/quran/yasser_ad-dussary/036.mp3')">▶ تشغيل</button>
+        <a href="https://download.quranicaudio.com/quran/yasser_ad-dussary/036.mp3" download>
+            <button class="download">⬇ تحميل</button>
+        </a>
+    </div>
+</div>
+
+<audio id="audioPlayer" controls></audio>
+
+</div>
+
+</body>
+</html>
